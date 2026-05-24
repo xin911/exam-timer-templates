@@ -1,0 +1,26 @@
+{
+  "version": "1.0.0",
+  "templates": [
+    {
+      "id": "cet4",
+      "name": "大学英语四级考试",
+      "nameEn": "CET-4",
+      "duration": 130,
+      "prepDuration": 1,
+      "language": "zh",
+      "audioDir": "audio/zh",
+      "templateFile": "templates/cet4.json"
+    },
+    {
+      "id": "cet6",
+      "name": "大学英语六级考试",
+      "nameEn": "CET-6",
+      "duration": 130,
+      "prepDuration": 1,
+      "language": "zh",
+      "audioDir": "audio/zh",
+      "templateFile": "templates/cet6.json"
+    }
+  ],
+  "audioBaseUrl": "https://raw.githubusercontent.com/xin911/exam-timer-templates/main/audio"
+}

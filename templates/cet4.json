@@ -1,0 +1,99 @@
+{
+  "id": "cet4",
+  "name": "大学英语四级考试",
+  "nameEn": "CET-4",
+  "duration": 130,
+  "prepDuration": 1,
+  "language": "zh",
+  "announcements": [
+    {
+      "id": "s1",
+      "timeOffset": 0,
+      "message": "考试开始",
+      "messageEn": "Exam start",
+      "type": 0,
+      "audioFile": "cet4_start.mp3",
+      "phase": "exam"
+    },
+    {
+      "id": "s2",
+      "timeOffset": 100,
+      "message": "距考试结束还有30分钟",
+      "messageEn": "30 minutes remaining",
+      "type": 1,
+      "audioFile": "cet4_30min.mp3",
+      "phase": "exam"
+    },
+    {
+      "id": "s3",
+      "timeOffset": 120,
+      "message": "距考试结束还有10分钟",
+      "messageEn": "10 minutes remaining",
+      "type": 2,
+      "audioFile": "cet4_10min.mp3",
+      "phase": "exam"
+    },
+    {
+      "id": "s4",
+      "timeOffset": 125,
+      "message": "距考试结束还有5分钟",
+      "messageEn": "5 minutes remaining",
+      "type": 2,
+      "audioFile": "cet4_5min.mp3",
+      "phase": "exam"
+    },
+    {
+      "id": "s5",
+      "timeOffset": 130,
+      "message": "考试结束，请停止答题",
+      "messageEn": "The exam is over. Please stop writing.",
+      "type": 2,
+      "audioFile": "cet4_end.mp3",
+      "phase": "exam"
+    }
+  ],
+  "prepAnnouncements": [
+    {
+      "id": "p1",
+      "timeOffset": 0,
+      "message": "请检查试卷，确认试卷完整，页码正确。",
+      "messageEn": "Please check your exam paper. Confirm all pages are present.",
+      "audioFile": "prep_check.mp3",
+      "phase": "prep"
+    },
+    {
+      "id": "p2",
+      "timeOffset": 12,
+      "message": "请在答题卡上填写姓名、准考证号等信息。",
+      "messageEn": "Fill in your name and candidate number on the answer sheet.",
+      "audioFile": "prep_fill.mp3",
+      "phase": "prep"
+    },
+    {
+      "id": "p3",
+      "timeOffset": 24,
+      "message": "注意答题规范，选择题使用2B铅笔填涂。",
+      "messageEn": "For multiple choice, use a 2B pencil to fill in bubbles.",
+      "audioFile": "prep_pencil.mp3",
+      "phase": "prep"
+    },
+    {
+      "id": "p4",
+      "timeOffset": 36,
+      "message": "非选择题使用黑色签字笔书写。",
+      "messageEn": "For written answers, use a black pen.",
+      "audioFile": "prep_pen.mp3",
+      "phase": "prep"
+    },
+    {
+      "id": "p5",
+      "timeOffset": 50,
+      "message": "准备时间即将结束，请将笔放下，等待考试正式开始。",
+      "messageEn": "Preparation time is ending. Please put down your pen and wait for the exam to begin.",
+      "audioFile": "prep_end.mp3",
+      "phase": "prep"
+    }
+  ],
+  "allowPause": false,
+  "allowReset": false
+}
